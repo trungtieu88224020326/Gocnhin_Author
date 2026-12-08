@@ -1,0 +1,20 @@
+/* Responsive switcher between authentic VnExpress PC (>=769px) and Mobile (<=768px) views */
+.vne-mobile-view {
+    display: none;
+}
+
+.vne-pc-view {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .vne-pc-view {
+        display: none !important;
+    }
+
+    .vne-mobile-view {
+        display: block !important;
+        width: 100%;
+        overflow-x: hidden;
+    }
+}
